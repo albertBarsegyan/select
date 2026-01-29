@@ -21,9 +21,6 @@ class Bot {
    */
   setupHandlers() {
     // Command handlers
-    this.bot.command('start', CommandHandler.handleStart);
-    this.bot.command('device', CommandHandler.handleDevice);
-    this.bot.command('select', CommandHandler.handleDevice);
     this.bot.command('new', CommandHandler.handleDevice);
     this.bot.command('help', CommandHandler.handleHelp);
 
