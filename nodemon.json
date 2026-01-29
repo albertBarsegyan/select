@@ -1,0 +1,18 @@
+{
+  "watch": [
+    "src/**/*.js",
+    "index.js",
+    ".env"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules/**",
+    "*.md",
+    "*.log"
+  ],
+  "delay": 1000,
+  "verbose": true,
+  "execMap": {
+    "js": "node"
+  }
+}
