@@ -1,5 +1,52 @@
+# Node modules
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
 .env
-npm-debug.log
-yarn-error.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
 .DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Optional npm cache
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional parcel cache
+.cache/
+.parcel-cache/
+
+# Optional VSCode files
+.vscode/
+
+# Optional JetBrains IDE files
+.idea/
+*.iml
+
+# Optional testing coverage
+coverage/
